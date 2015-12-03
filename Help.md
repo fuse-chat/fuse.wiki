@@ -2,6 +2,7 @@
 
 * Sign-in + Registration
 * Permissions
+* Not seeing any groups?
 * Groups
 * Messages
 * Preferences
@@ -14,6 +15,12 @@ Sign-in using Google, Facebook, or by providing your own username/password.
 # Permissions
 
 **The app needs permission to your geolocation and to send desktop notifications.** For the best experience, allow these when prompted by your browser.
+
+# Not seeing groups?
+
+* No groups exist near the location you're at
+* You are not sharing your location (see Permissions section)
+* Create one yourself!
 
 # Groups
 
