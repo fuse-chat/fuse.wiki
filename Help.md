@@ -1,5 +1,12 @@
 # Using the app
 
+* Sign-in + Registration
+* Permissions
+* Groups
+* Messages
+* Preferences
+* Notifications
+
 # Sign-in + Registration
 
 Sign-in using Google, Facebook, or by providing your own username/password.
