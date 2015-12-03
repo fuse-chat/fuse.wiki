@@ -24,7 +24,7 @@ Sign-in using Google, Facebook, or by providing your own username/password.
 
 * Type your message into the input area at the bottom and hit [Enter] or the Send button
 * Text messages can be sent normally
-* To send a gif or image, use the message format should be: `/gif <url-of-gif>`. For example:
+* To send a gif or image, the message format should be: `/gif <url-for-the-gif>`. For example:
 
 ````
 /gif http://i.imgur.com/rV0XowZ.gif
@@ -40,4 +40,4 @@ Edit your preferences by clicking on the button at the top-right
 # Notifications
 
 * If setup and logged-in, you will receive desktop notifications when someone else mentions a _hotword_ in your preferences
-* **Note:** You will not receive desktop notifications sent by yourself
+* **Note:** You will not receive desktop notifications for message sent by yourself
